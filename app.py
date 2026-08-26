@@ -14,7 +14,7 @@ init_db()
 st.set_page_config(page_title="AI Lead Qualifier", page_icon="", layout="centered")
 st.title("AI Lead Qualification Tool")
 
-with st.form("lead_form"):
+with st.form("lead_form", clear_on_submit=True):
     st.subheader("Lead Information")
     company = st.text_input("Company Name", placeholder="Acme Corp")
     website = st.text_input("Website URL", placeholder="https://acme.com")
