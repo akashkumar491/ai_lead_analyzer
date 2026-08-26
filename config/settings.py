@@ -17,5 +17,5 @@ def _get(key: str, default: str = "") -> str:
 
 GOOGLE_API_KEY = _get("GOOGLE_API_KEY")
 TAVILY_API_KEY = _get("TAVILY_API_KEY")
-GEMINI_MODEL = _get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = _get("GEMINI_MODEL", "gemini-3.6-flash")
 DATABASE_URL = _get("DATABASE_URL", "sqlite:///leads.db")
